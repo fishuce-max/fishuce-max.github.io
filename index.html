@@ -12,13 +12,13 @@
 
     <style>
         :root {
-            --cream: #f2f5ef;
-            --ink: #1a2418;
+            --cream: #ffffff;
+            --ink: #111111;
             --warm: #7a9a5a;
             --rust: #507d2a;
             --sage: #6b8c4e;
-            --slate: #4a5545;
-            --paper: #e6ede0;
+            --slate: #555555;
+            --paper: #f2f2f2;
             --sap-green: #507d2a;
             --dark-bg: #0a0a0a;
             --light-text: #e8e4dc;
@@ -1075,6 +1075,51 @@
             opacity: 1;
             transform: translateY(0);
         }
+        /* ===== v4: white & black from Exhibition onward ===== */
+        #exhibition, #cv, #work, #essay {
+            background-color: #ffffff;
+            color: #111111;
+            border-top: 1px solid #e6e6e6;
+        }
+        #exhibition .section-tag, #cv .section-tag, #work .section-tag, #essay .section-tag {
+            color: #111111;
+        }
+        #cv .section-number, #work .section-number, #essay .section-number {
+            -webkit-text-stroke: 1px rgba(0, 0, 0, 0.08);
+        }
+        .exhibition-year, .cv-year, .work-year { color: #8a8a8a; }
+        .work-card:hover .work-year { color: #9a9a9a; }
+        .exhibition-card { background-color: #111111; }
+        .exhibition-poster { background-color: #f2f2f2; }
+        .exhibition-track::-webkit-scrollbar-track { background: #eeeeee; }
+        .exhibition-track::-webkit-scrollbar-thumb { background: #111111; }
+        .arrow-btn { background: #ffffff; color: #111111; border-color: #111111; }
+        .arrow-btn:hover { background: #111111; color: #ffffff; }
+        .lang-btn { color: #111111; border-color: #111111; }
+        .lang-btn.active { background: #111111; color: #ffffff; }
+        .cv-column h3, #cv h3 { border-bottom-color: #111111; }
+        .cv-item { border-bottom-color: rgba(0, 0, 0, 0.1); }
+        .cv-venue, .work-subtitle, .essay-subtitle { color: #555555; }
+        .work-card, .essay-card { border-color: #111111; }
+        .work-card:hover, .essay-card:hover { background-color: #111111; color: #ffffff; }
+        .work-card:hover .work-subtitle, .essay-card:hover .essay-subtitle { color: rgba(255, 255, 255, 0.75); }
+
+        #contact {
+            background-color: #0a0a0a;
+            color: #f2f2f2;
+            border-top: 1px solid #1f1f1f;
+        }
+        #contact .section-tag, .contact-label { color: #8a8a8a; }
+        .contact-value, .contact-value a { color: #f2f2f2; }
+        .form-group { border-bottom-color: rgba(255, 255, 255, 0.25); }
+        .form-group input, .form-group textarea { color: #f2f2f2; }
+        .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255, 255, 255, 0.4); }
+        .form-submit { border-color: #f2f2f2; color: #f2f2f2; }
+        .form-submit:hover { background-color: #f2f2f2; color: #0a0a0a; }
+
+        footer { background-color: #000000; border-top: 1px solid #1a1a1a; }
+        footer a:hover { color: #ffffff; }
+
     </style>
 </head>
 <body>
@@ -1126,14 +1171,14 @@
                         <p>물·땅이 지닌 물질 자율성과 우주적 역학, 신화적 이미지들을 매개로 보이지 않는 관계망을 감각의 차원으로 제시합니다. 조각·설치에 뿌리를 둔 전시를 공간-담론적 실험실로 삼아 관객이 '감각-존재-생태'의 조건을 다시 마주하도록 유도하는 일을 합니다.</p>
                         <p>조소과 출신 설치미술가로 시작해서 6년간 기관 소속 큐레이터로 상업과 비상업의 경계를 넘나드는 다양한 기획에 참여했고, 현재 비평, 설치, 베뉴 내 아트 컨설팅, 프로젝트 협력 등을 진행 중입니다.</p>
                         <p>독립 후의 연구 중심 실천은 상업/비상업, 예술/과학, 인간/비-인간 경계를 넘나들며 전시 기획, 비평적 글쓰기, 워크숍, 협업 프로그램 등을 통해 세계 만들기(world-building: 도나해러웨이)를 수행하는 것입니다. 물질이 스스로 말하게 하는 '매개(mediation)' 전략과 '낯설게 하기' 장치를 결합해 관객은 자신이 딛는 토양과 흐르는 물, 공존하는 종(species)의 목소리를 동시적으로 경험하며, 삶·죽음·생성을 둘러싼 존재론적 질문을 감각적으로 탐사하도록 해왔습니다.</p>
-                        <p>최근 '염원'이라는 주제로 도나 해러웨이의 '함께-되기' 개념에 대해 풀어냈고, 신한갤러리 역삼에서 2026년 10월 3인 단체전으로 전시 예정입니다.</p>
+                        <p>최근 '염원'이라는 주제로 도나 해러웨이의 '함께-되기' 개념을 풀어낸 3인 단체전 《염원, Toward the Other Within》을 2026년 10월 신한갤러리 역삼에서 선보였습니다.</p>
                     </div>
 
                     <div class="about-bio-en">
                         <p>Through the material autonomy of water and earth, cosmic dynamics, and mythological imagery, I present invisible networks of relations at the level of sensory experience. Rooted in sculpture and installation, I transform exhibitions into spatial-discursive laboratories that invite audiences to re-encounter the conditions of 'sensation-being-ecology.'</p>
                         <p>Beginning as an installation artist with a background in sculpture, I spent six years as an institutional curator, participating in diverse projects across commercial and non-commercial boundaries. Currently, I am engaged in criticism, installation, art consulting within venues, and collaborative projects.</p>
                         <p>My research-driven practice since going independent traverses the boundaries of commercial/non-commercial, art/science, and human/non-human, performing world-building (Donna Haraway) through exhibition curation, critical writing, workshops, and collaborative programs. By combining 'mediation' strategies that let materials speak for themselves with defamiliarization devices, audiences simultaneously experience the soil beneath their feet, flowing water, and the voices of coexisting species, sensorially exploring ontological questions surrounding life, death, and becoming.</p>
-                        <p>Recently, I have been exploring Donna Haraway's concept of 'becoming-with' under the theme of 'Yeomwon,' with a three-person group exhibition planned for October 2026 at Shinhan Gallery Yeoksam.</p>
+                        <p>Recently, I have been exploring Donna Haraway's concept of 'becoming-with' under the theme of 'Yeomwon,' which culminated in the three-person group exhibition <em>Yeomwon, Toward the Other Within</em> at Shinhan Gallery Yeoksam in October 2026.</p>
                     </div>
                 </div>
 
@@ -1193,18 +1238,20 @@
         <div class="exhibition-track ex-kr" id="exhibitionTrack">
             <div class="exhibition-card">
                 <div class="exhibition-poster">
-                    <div class="poster-placeholder">Yeomwon: Yet to Arrive</div>
+                    <a href="work-yeomwon.html" style="display:block; width:100%; height:100%;">
+                        <img src="images/yeomwon-poster.jpg" alt="염원, Toward the Other Within">
+                    </a>
                 </div>
                 <div class="exhibition-year">2026</div>
-                <div class="exhibition-name">염원: 도래하지 않은</div>
-                <div class="exhibition-artists">신한갤러리 역삼</div>
-                <div class="exhibition-venue">서울</div>
+                <div class="exhibition-name">염원, Toward the Other Within</div>
+                <div class="exhibition-artists">권민철, 문서진, 이승연</div>
+                <div class="exhibition-venue">신한갤러리 역삼, 서울</div>
             </div>
 
             <div class="exhibition-card">
                 <div class="exhibition-poster">
                     <a href="work-beneath-upon-beyond.html" style="display:block; width:100%; height:100%;">
-                        <img src="beneath-poster.jpg" style="cursor:pointer;" alt="Beneath, Upon, Beyond" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>Beneath, Upon, Beyond</div>'">
+                        <img src="images/beneath-poster.jpg" style="cursor:pointer;" alt="Beneath, Upon, Beyond" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>Beneath, Upon, Beyond</div>'">
                     </a>
                 </div>
                 <div class="exhibition-year">2025</div>
@@ -1216,7 +1263,7 @@
             <div class="exhibition-card">
                 <div class="exhibition-poster">
                     <a href="work-dispatchers.html" style="display:block; width:100%; height:100%;">
-                        <img src="dispatchers_2.jpg" style="cursor:pointer;" alt="파견체들">
+                        <img src="images/dispatchers-2.jpg" style="cursor:pointer;" alt="파견체들">
                     </a>
                 </div>
                 <div class="exhibition-year">2024</div>
@@ -1249,7 +1296,7 @@
 
             <div class="exhibition-card">
                 <div class="exhibition-poster">
-                    <img src="samoha-poster.jpg" alt="내가 사모하는 것에 무슨 쓸모가 있나요" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>내가 사모하는 것에 무슨 쓸모가 있나요</div>'">
+                    <img src="images/samoha-poster.jpg" alt="내가 사모하는 것에 무슨 쓸모가 있나요" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>내가 사모하는 것에 무슨 쓸모가 있나요</div>'">
                 </div>
                 <div class="exhibition-year">2018</div>
                 <div class="exhibition-name">내가 사모하는 것에 무슨 쓸모가 있나요</div>
@@ -1262,18 +1309,20 @@
         <div class="exhibition-track ex-en active" id="exhibitionTrackEn">
             <div class="exhibition-card">
                 <div class="exhibition-poster">
-                    <div class="poster-placeholder">Yeomwon: Yet to Arrive</div>
+                    <a href="work-yeomwon.html" style="display:block; width:100%; height:100%;">
+                        <img src="images/yeomwon-poster.jpg" alt="Yeomwon, Toward the Other Within">
+                    </a>
                 </div>
                 <div class="exhibition-year">2026</div>
-                <div class="exhibition-name">Yeomwon: Yet to Arrive</div>
-                <div class="exhibition-artists">Shinhan Gallery Yeoksam</div>
-                <div class="exhibition-venue">Seoul</div>
+                <div class="exhibition-name">Yeomwon, Toward the Other Within</div>
+                <div class="exhibition-artists">Mincheol Gwon, Sujin Moon, Seungyeon Yi</div>
+                <div class="exhibition-venue">Shinhan Gallery Yeoksam, Seoul</div>
             </div>
 
             <div class="exhibition-card">
                 <div class="exhibition-poster">
                     <a href="work-beneath-upon-beyond.html" style="display:block; width:100%; height:100%;">
-                        <img src="beneath-poster.jpg" style="cursor:pointer;" alt="Beneath, Upon, Beyond" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>Beneath, Upon, Beyond</div>'">
+                        <img src="images/beneath-poster.jpg" style="cursor:pointer;" alt="Beneath, Upon, Beyond" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>Beneath, Upon, Beyond</div>'">
                     </a>
                 </div>
                 <div class="exhibition-year">2025</div>
@@ -1285,7 +1334,7 @@
             <div class="exhibition-card">
                 <div class="exhibition-poster">
                     <a href="work-dispatchers.html" style="display:block; width:100%; height:100%;">
-                        <img src="dispatchers_2.jpg" style="cursor:pointer;" alt="Dispatchers">
+                        <img src="images/dispatchers-2.jpg" style="cursor:pointer;" alt="Dispatchers">
                     </a>
                 </div>
                 <div class="exhibition-year">2024</div>
@@ -1318,7 +1367,7 @@
 
             <div class="exhibition-card">
                 <div class="exhibition-poster">
-                    <img src="samoha-poster.jpg" alt="What Use Is What I Love" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>What Use Is What I Love</div>'">
+                    <img src="images/samoha-poster.jpg" alt="What Use Is What I Love" onerror="this.parentElement.innerHTML='<div class=\'poster-placeholder\'>What Use Is What I Love</div>'">
                 </div>
                 <div class="exhibition-year">2018</div>
                 <div class="exhibition-name">What Use Is What I Love</div>
@@ -1358,8 +1407,8 @@
                 <h3>독립 기획</h3>
                 <div class="cv-item">
                     <div class="cv-year">2026</div>
-                    <div class="cv-title">염원: 도래하지 않은</div>
-                    <div class="cv-venue">신한갤러리 역삼 (예정)</div>
+                    <div class="cv-title">염원, Toward the Other Within</div>
+                    <div class="cv-venue">신한갤러리 역삼, 서울</div>
                 </div>
                 <div class="cv-item">
                     <div class="cv-year">2025</div>
@@ -1459,8 +1508,8 @@
                 <h3>Selected Exhibitions</h3>
                 <div class="cv-item">
                     <div class="cv-year">2026</div>
-                    <div class="cv-title">Longing: The Unarrived</div>
-                    <div class="cv-venue">Shinhan Gallery Yeoksam (Forthcoming)</div>
+                    <div class="cv-title">Yeomwon, Toward the Other Within</div>
+                    <div class="cv-venue">Shinhan Gallery Yeoksam, Seoul</div>
                 </div>
                 <div class="cv-item">
                     <div class="cv-year">2025</div>
@@ -1563,11 +1612,13 @@
         </div>
 
         <div class="work-grid">
-            <div class="work-card">
-                <div class="work-year">2026</div>
-                <div class="work-title">염원: 도래하지 않은</div>
-                <div class="work-subtitle">Longing: The Unarrived -- Shinhan Gallery Yeoksam, Seoul</div>
-            </div>
+            <a href="work-yeomwon.html" class="work-card-link" style="text-decoration: none; color: inherit;">
+                <div class="work-card">
+                    <div class="work-year">2026</div>
+                    <div class="work-title">염원, Toward the Other Within | 권민철, 문서진, 이승연</div>
+                    <div class="work-subtitle">Shinhan Gallery Yeoksam, Seoul</div>
+                </div>
+            </a>
 
             <a href="work-beneath-upon-beyond.html" class="work-card-link" style="text-decoration: none; color: inherit;">
                 <div class="work-card">
