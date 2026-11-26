@@ -310,3 +310,29 @@ html[data-lang="en"] .ko { display: none !important; }
     .grid.lead { grid-template-columns: 1fr; }
     .foot { padding: 1.5rem 1rem; flex-direction: column; gap: 0.8rem; }
 }
+
+/* Statement & artist texts: Pretendard */
+.statement .body,
+.statement .body p,
+.statement .title-callout,
+.statement .artist,
+.statement .artist span,
+.statement .credit,
+.statement .notes,
+.archive-list li {
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif;
+}
+.statement .body { font-size: 0.97rem; line-height: 1.9; letter-spacing: -0.005em; }
+.statement .title-callout { font-weight: 600; }
+.statement .artist { font-weight: 600; color: var(--dim); }
+.statement .artist span { font-weight: 600; }
+
+/* Installation view: natural proportions, first photo full width */
+.grid.views { grid-template-columns: repeat(2, 1fr); align-items: start; }
+.grid.views figure { aspect-ratio: auto; }
+.grid.views figure img { height: auto; }
+.grid.views figure:first-child { grid-column: 1 / -1; }
+.w-body > .cap:first-child { margin-top: 0; }
+@media (max-width: 500px) {
+    .grid.views { grid-template-columns: 1fr; }
+}
